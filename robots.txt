@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://world-inventions-atlas.vercel.app/sitemap.xml
